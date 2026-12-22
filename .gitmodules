@@ -11,3 +11,6 @@
 [submodule "exmort"]
 	path = exmort
 	url = https://github.com/shanlong-who/exmort
+[submodule "ggforma"]
+	path = ggforma
+	url = https://github.com/shanlong-who/ggforma
